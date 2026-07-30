@@ -1,0 +1,7 @@
+Metric,Value
+Total Records,10200.0
+Missing Values,100.0
+Duplicate Records,200.0
+Invalid Amounts,51.0
+Invalid Status,51.0
+Data Quality Score,96.06
